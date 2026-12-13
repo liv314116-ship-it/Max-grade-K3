@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ExtensionInfo
-    displayName="@string/extension_name"
-    icon="@drawable/ic_launcher_foreground"
-    id="template-id"
+    id="max_grade_ext"
+    displayName="Pente Max"
     scansDevices="false">
-    <!-- DataType ... -->
+    <DataType
+        typeId="max_grade"
+        displayName="Pente Max (%)"
+        description="Pente maximale gravie durant la sortie"
+        graphical="false" />
 </ExtensionInfo>
