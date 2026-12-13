@@ -20,4 +20,5 @@ android {
 }
 dependencies {
     implementation("com.github.hammerheadnav:karoo-ext:1.1.8")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
 }
