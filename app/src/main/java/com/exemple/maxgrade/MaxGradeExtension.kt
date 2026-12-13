@@ -19,7 +19,7 @@ class MaxGradeExtension : KarooExtension("max_grade_ext", "1.0") {
     }
 
     private fun observeGradeAndRide() {
-        karooSystem.addConsumer(OnStreamState.StartStreaming(DataType.Type.SLOPE)) { event ->
+        karooSystem.addConsumer(OnStreamState.StartStreaming(DataType.Type.ELEVATION_GRADE)) { event ->
             val state = event.state as? StreamState.Streaming ?: return@addConsumer
             val current = state.dataPoint.singleValue ?: return@addConsumer
             if (current in -45.0..45.0 && current > peakGrade) peakGrade = current
